@@ -230,7 +230,7 @@ const styles = StyleSheet.create({
   },
   foundBanner: {
     position: 'absolute',
-    bottom: 0,
+    bottom: -80,
     left: 0,
     right: 0,
     backgroundColor: '#1E2A3A',
@@ -238,7 +238,7 @@ const styles = StyleSheet.create({
     borderTopRightRadius: 28,
     paddingHorizontal: 28,
     paddingTop: 24,
-    paddingBottom: 40,
+    paddingBottom: 120,
     alignItems: 'center',
     gap: 12,
     shadowColor: '#000',
