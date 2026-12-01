@@ -9,5 +9,5 @@
     "preview": { "distribution": "internal" },
     "production": { "autoIncrement": true }
   },
-  "submit": { "production": { "ios": { "ascAppId": "FILL_IN_AFTER_APP_STORE_CONNECT_RECORD" } } }
+  "submit": { "production": { "ios": { "ascAppId": "6781497274" } } }
 }
