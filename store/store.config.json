@@ -1,0 +1,28 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Grinfinder",
+        "subtitle": "Find the Happy Face",
+        "description": "Can you spot the smile in the crowd?\n\nGrinfinder is a fast, satisfying visual search game inspired by classic psychology research. Each round you're shown a grid of hand-drawn schematic faces — all wearing unfriendly expressions, except one. Find the single smiling face before the others distract you.\n\nSimple to pick up, surprisingly hard to put down.\n\n• Randomly generated grids every round\n• Six unique face expressions\n• Juicy animations and haptic feedback\n• No ads, no accounts, no data collected\n• Keeps score so you can challenge yourself",
+        "keywords": [
+          "visual search",
+          "find the difference",
+          "psychology",
+          "reaction time",
+          "brain game",
+          "puzzle",
+          "faces",
+          "attention",
+          "quick game",
+          "casual"
+        ],
+        "releaseNotes": "First release.",
+        "marketingUrl": "https://klister10.github.io/grin_finder/",
+        "supportUrl": "https://klister10.github.io/grin_finder/support.html",
+        "privacyPolicyUrl": "https://klister10.github.io/grin_finder/privacy.html"
+      }
+    }
+  }
+}

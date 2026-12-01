@@ -11,8 +11,9 @@ export default {
     ios: {
       supportsTablet: true,
       bundleIdentifier: IS_DEV
-        ? 'com.kathleenlister.grinfinder.dev'
-        : 'com.kathleenlister.grinfinder',
+        ? 'com.littlelarklabs.grinfinder.dev'
+        : 'com.littlelarklabs.grinfinder',
+      supportsTablet: false,
       infoPlist: { ITSAppUsesNonExemptEncryption: false },
     },
     plugins: ['expo-dev-client'],
