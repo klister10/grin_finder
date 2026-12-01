@@ -9,5 +9,5 @@
     "preview": { "distribution": "internal" },
     "production": { "autoIncrement": true }
   },
-  "submit": { "production": { "ios": { "ascAppId": "6781497274" } } }
+  "submit": { "production": { "ios": { "ascAppId": "6841669515" } } }
 }
